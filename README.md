@@ -1,5 +1,7 @@
 # Maker Poocha Badge 2026 (മേക്കർ പൂച്ച)
 
+**Repository:** [github.com/tinkerhub/maker-poocha-badge-2026](https://github.com/tinkerhub/maker-poocha-badge-2026)  ·  **Gerbers:** [download zip](hardware/gerber/maker-poocha-badge-2026-gerber.zip)  ·  **Simulation:** [docs/simulation.html](docs/simulation.html)
+
 A 40 × 40 mm cat-shaped PCB badge for the TinkerSpace **Space Carnival** badge contest. The cat's eyes are two green LEDs that blink on their own, driven by a classic two-transistor circuit. There's no microcontroller and no code: just resistors, capacitors and a CR2032 coin cell.
 
 A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take turns, like a wink) or **SYNC** (both blink together).
@@ -8,6 +10,33 @@ A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take tur
   <img src="docs/images/render-front.png" alt="Maker Poocha badge, front" width="48%">
   <img src="docs/images/render-back.png" alt="Maker Poocha badge, back" width="48%">
 </p>
+
+## Get the files
+
+Clone the repository, or download it as a zip from the green **Code** button on [GitHub](https://github.com/tinkerhub/maker-poocha-badge-2026):
+
+```bash
+git clone https://github.com/tinkerhub/maker-poocha-badge-2026.git
+cd maker-poocha-badge-2026
+```
+
+The same address is printed on the back of the badge, so anyone holding one can find these files.
+
+## Repository layout
+
+```
+maker-poocha-badge-2026/
+├── README.md                     this file
+├── hardware/
+│   ├── gerber/
+│   │   └── maker-poocha-badge-2026-gerber.zip   fab-ready Gerbers and drill files
+│   └── case/
+│       ├── maker-poocha-body.stl                sitting cat body (desk stand)
+│       └── maker-poocha-back-cover.stl          back cover with keychain hole
+└── docs/
+    ├── simulation.html           live Falstad simulation (ALT / SYNC)
+    └── images/                   renders, schematic, timing and case pictures
+```
 
 ## Documents
 
@@ -168,6 +197,10 @@ The renders use the board's real Gerber layers (copper, mask, silkscreen and dri
 ## Ordering the PCB
 
 Upload [`maker-poocha-badge-2026-gerber.zip`](hardware/gerber/maker-poocha-badge-2026-gerber.zip) to Lion Circuits (or any PCB fab). Use 2 layers, 1.6 mm FR-4, a 40 × 40 mm board, blue solder mask and white silkscreen.
+
+## Contributing
+
+Found a mistake, built one, or made your own version? Open an issue or a pull request at [github.com/tinkerhub/maker-poocha-badge-2026](https://github.com/tinkerhub/maker-poocha-badge-2026/issues). Photos of finished badges are welcome.
 
 ## Credits
 
