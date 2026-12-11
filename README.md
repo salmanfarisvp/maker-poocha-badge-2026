@@ -211,7 +211,6 @@ Found a mistake, built one, or made your own version? Open an issue or a pull re
 
 ## Credits
 
-- Badge design: Salman Faris ([@salmanfarisvp](https://github.com/salmanfarisvp))
 - Made for the TinkerSpace Space Carnival, Kochi
 - PCBs by Lion Circuits
 - Circuit checked in the [Falstad circuit simulator](https://www.falstad.com/circuit/)
