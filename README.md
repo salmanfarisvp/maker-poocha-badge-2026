@@ -1,0 +1,138 @@
+# Maker Cat Badge (മേക്കർ പൂച്ച)
+
+A 40 × 40 mm cat-shaped PCB badge for the TinkerSpace **Space Carnival** badge contest. The cat's eyes are two green LEDs that blink on their own, driven by a classic two-transistor circuit. There's no microcontroller and no code: just resistors, capacitors and a CR2032 coin cell.
+
+A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take turns, like a wink) or **SYNC** (both blink together).
+
+<p align="center">
+  <img src="docs/images/render-front.png" alt="Maker Cat badge, front" width="48%">
+  <img src="docs/images/render-back.png" alt="Maker Cat badge, back" width="48%">
+</p>
+
+## Documents
+
+| What | File |
+|---|---|
+| Gerber files (fab-ready zip) | [`hardware/gerber/`](hardware/gerber/) |
+| Schematic | [`docs/images/schematic.jpg`](docs/images/schematic.jpg) |
+| Live circuit simulation (ALT mode) | [Open in Falstad](https://www.falstad.com/circuit/circuitjs.html?cct=%24%201%200.0001%203.6%2050%205%2050%205e-11%0AR%2048%2048%2048%2016%200%200%2040%203%200%200%200.5%0Aw%2048%2048%20128%2048%200%0Aw%20128%2048%20432%2048%200%0Aw%20432%2048%20480%2048%200%0Aw%20480%2048%20512%2048%200%0A162%20128%2048%20128%20112%202%20default-led%201%200%200%200.001%0Ar%20128%20112%20128%20192%200%201000%0Aw%20128%20192%20128%20208%200%0At%2096%20224%20128%20224%200%201%200%200%20400%20default%0Ag%20128%20240%20128%20272%200%200%0A162%20432%2048%20432%20112%202%20default-led%201%200%200%200.001%0Ar%20432%20112%20432%20144%200%201000%0As%20432%20144%20432%20192%200%200%20false%0As%20432%20144%20352%20144%200%201%20false%0Aw%20352%20144%20352%20112%200%0Aw%20352%20112%20176%20112%200%0Aw%20176%20112%20176%20192%200%0Aw%20432%20192%20432%20208%200%0Ar%20480%2048%20480%20160%200%2022000%0Aw%20480%20160%20480%20192%200%0Aw%20480%20192%20432%20192%200%0At%20464%20224%20432%20224%200%201%200%200%20400%20default%0Ag%20432%20240%20432%20272%200%200%0Ar%2048%2048%2048%20160%200%20100000%0Aw%2048%20160%2048%20224%200%0Aw%2048%20224%2096%20224%200%0Ar%20512%2048%20512%20160%200%20100000%0Aw%20512%20160%20512%20224%200%0Aw%20512%20224%20464%20224%200%0Aw%20128%20192%20176%20192%200%0A209%20176%20192%20256%20192%200%200.00001%200.3%200.3%201%0Aw%20256%20192%20256%20288%200%0Aw%20256%20288%20512%20288%200%0Aw%20512%20288%20512%20224%200%0A209%20384%20192%20304%20192%200%200.00001%200%200%201%0Aw%20384%20192%20432%20192%200%0Aw%20304%20192%20304%20304%200%0Aw%20304%20304%2048%20304%200%0Aw%2048%20304%2048%20224%200%0Ax%20440%20174%20470%20174%204%2013%20ALT%0Ax%20362%20136%20400%20136%204%2013%20SYNC%0Ax%20200%20368%20260%20368%204%2013%20SJ1%3A%5Csclose%5CsONE%5Cspad%5Cs%28ALT%5Csor%5CsSYNC%29%2C%5Csnever%5Csboth%0A) |
+| Live circuit simulation (SYNC mode) | [Open in Falstad](https://www.falstad.com/circuit/circuitjs.html?cct=%24%201%200.0001%203.6%2050%205%2050%205e-11%0AR%2048%2048%2048%2016%200%200%2040%203%200%200%200.5%0Aw%2048%2048%20128%2048%200%0Aw%20128%2048%20432%2048%200%0Aw%20432%2048%20480%2048%200%0Aw%20480%2048%20512%2048%200%0A162%20128%2048%20128%20112%202%20default-led%201%200%200%200.001%0Ar%20128%20112%20128%20192%200%201000%0Aw%20128%20192%20128%20208%200%0At%2096%20224%20128%20224%200%201%200%200%20400%20default%0Ag%20128%20240%20128%20272%200%200%0A162%20432%2048%20432%20112%202%20default-led%201%200%200%200.001%0Ar%20432%20112%20432%20144%200%201000%0As%20432%20144%20432%20192%200%201%20false%0As%20432%20144%20352%20144%200%200%20false%0Aw%20352%20144%20352%20112%200%0Aw%20352%20112%20176%20112%200%0Aw%20176%20112%20176%20192%200%0Aw%20432%20192%20432%20208%200%0Ar%20480%2048%20480%20160%200%2022000%0Aw%20480%20160%20480%20192%200%0Aw%20480%20192%20432%20192%200%0At%20464%20224%20432%20224%200%201%200%200%20400%20default%0Ag%20432%20240%20432%20272%200%200%0Ar%2048%2048%2048%20160%200%20100000%0Aw%2048%20160%2048%20224%200%0Aw%2048%20224%2096%20224%200%0Ar%20512%2048%20512%20160%200%20100000%0Aw%20512%20160%20512%20224%200%0Aw%20512%20224%20464%20224%200%0Aw%20128%20192%20176%20192%200%0A209%20176%20192%20256%20192%200%200.00001%200.3%200.3%201%0Aw%20256%20192%20256%20288%200%0Aw%20256%20288%20512%20288%200%0Aw%20512%20288%20512%20224%200%0A209%20384%20192%20304%20192%200%200.00001%200%200%201%0Aw%20384%20192%20432%20192%200%0Aw%20304%20192%20304%20304%200%0Aw%20304%20304%2048%20304%200%0Aw%2048%20304%2048%20224%200%0Ax%20440%20174%20470%20174%204%2013%20ALT%0Ax%20362%20136%20400%20136%204%2013%20SYNC%0Ax%20200%20368%20260%20368%204%2013%20SJ1%3A%5Csclose%5CsONE%5Cspad%5Cs%28ALT%5Csor%5CsSYNC%29%2C%5Csnever%5Csboth%0A) |
+| Simulation page for GitHub Pages | [`docs/simulation.html`](docs/simulation.html) |
+| Renders and diagrams | [`docs/images/`](docs/images/) |
+
+## Contest rules this badge meets
+
+| Rule | Maker Cat |
+|---|---|
+| Board size 40 × 40 mm | Cat outline fits exactly in 40.0 × 40.0 mm |
+| CR2032 coin cell | BS-2-1 through-hole holder on the back |
+| All through-hole parts, no microcontroller | 13 THT parts; the blinking is analog |
+| Slide switch | SW1, SS-12D00 on the back |
+| Plated keychain hole | 3.2 mm plated hole in the left ear (5.6 mm ring) |
+| Parts budget ₹50 to 60 | About ₹28 in parts at etstore.in prices (see [BOM](#bill-of-materials)) |
+| TinkerSpace and Lion Circuits logos | Both on the front paws |
+
+## How it works
+
+The eyes are driven by an **astable multivibrator**: two BC547 transistors that keep switching each other on and off. Each transistor's collector is coupled to the other transistor's base through a 10 µF capacitor.
+
+1. Say Q1 is on. Its collector drops to almost 0 V, so LED1 (in series with 1 kΩ) lights.
+2. That sudden drop is passed through C1 to Q2's base and pushes it below 0 V, so Q2 turns off.
+3. C1 now charges slowly through the 100 kΩ resistor R2. When Q2's base climbs back to about 0.6 V, Q2 turns on.
+4. Q2's collector drops, and C2 passes that drop to Q1's base, turning Q1 off. Now the same thing happens on the other side through R1.
+
+Each side stays on for about **t ≈ 0.693 × R × C = 0.693 × 100 kΩ × 10 µF ≈ 0.69 s**, so one full blink cycle takes about 1.4 s. Bigger capacitors or base resistors give a slower blink.
+
+### ALT and SYNC (solder jumper SJ1)
+
+LED1 always hangs off Q1's collector. LED2's cathode goes to the middle pad of SJ1, and you bridge it to one side:
+
+- **ALT**: LED2 goes to Q2's collector. The eyes take turns.
+- **SYNC**: LED2 goes to Q1's collector. Both eyes light while Q1 is on.
+
+In SYNC mode, LED2 no longer loads Q2. R5 (22 kΩ) keeps Q2's collector pulled up so the oscillator keeps running in both modes.
+
+> ⚠️ Bridge **one** side of SJ1 only. If you bridge both, Q1 and Q2's collectors are tied together and the circuit stops oscillating.
+
+### Simulation
+
+[![Falstad simulation of the Maker Cat circuit, click to open it live](docs/images/simulation.gif)](https://www.falstad.com/circuit/circuitjs.html?cct=%24%201%200.0001%203.6%2050%205%2050%205e-11%0AR%2048%2048%2048%2016%200%200%2040%203%200%200%200.5%0Aw%2048%2048%20128%2048%200%0Aw%20128%2048%20432%2048%200%0Aw%20432%2048%20480%2048%200%0Aw%20480%2048%20512%2048%200%0A162%20128%2048%20128%20112%202%20default-led%201%200%200%200.001%0Ar%20128%20112%20128%20192%200%201000%0Aw%20128%20192%20128%20208%200%0At%2096%20224%20128%20224%200%201%200%200%20400%20default%0Ag%20128%20240%20128%20272%200%200%0A162%20432%2048%20432%20112%202%20default-led%201%200%200%200.001%0Ar%20432%20112%20432%20144%200%201000%0As%20432%20144%20432%20192%200%200%20false%0As%20432%20144%20352%20144%200%201%20false%0Aw%20352%20144%20352%20112%200%0Aw%20352%20112%20176%20112%200%0Aw%20176%20112%20176%20192%200%0Aw%20432%20192%20432%20208%200%0Ar%20480%2048%20480%20160%200%2022000%0Aw%20480%20160%20480%20192%200%0Aw%20480%20192%20432%20192%200%0At%20464%20224%20432%20224%200%201%200%200%20400%20default%0Ag%20432%20240%20432%20272%200%200%0Ar%2048%2048%2048%20160%200%20100000%0Aw%2048%20160%2048%20224%200%0Aw%2048%20224%2096%20224%200%0Ar%20512%2048%20512%20160%200%20100000%0Aw%20512%20160%20512%20224%200%0Aw%20512%20224%20464%20224%200%0Aw%20128%20192%20176%20192%200%0A209%20176%20192%20256%20192%200%200.00001%200.3%200.3%201%0Aw%20256%20192%20256%20288%200%0Aw%20256%20288%20512%20288%200%0Aw%20512%20288%20512%20224%200%0A209%20384%20192%20304%20192%200%200.00001%200%200%201%0Aw%20384%20192%20432%20192%200%0Aw%20304%20192%20304%20304%200%0Aw%20304%20304%2048%20304%200%0Aw%2048%20304%2048%20224%200%0Ax%20440%20174%20470%20174%204%2013%20ALT%0Ax%20362%20136%20400%20136%204%2013%20SYNC%0Ax%20200%20368%20260%20368%204%2013%20SJ1%3A%5Csclose%5CsONE%5Cspad%5Cs%28ALT%5Csor%5CsSYNC%29%2C%5Csnever%5Csboth%0A)
+
+The animation above shows the [Falstad](https://www.falstad.com/circuit/) simulation we used to check the design. The ALT and SYNC switches stand in for the solder jumper. Click the image to run it live in your browser; click a switch to change modes. The simulator runs slower than real time, so the blink looks slower than on the badge.
+
+- [Run ALT mode live](https://www.falstad.com/circuit/circuitjs.html?cct=%24%201%200.0001%203.6%2050%205%2050%205e-11%0AR%2048%2048%2048%2016%200%200%2040%203%200%200%200.5%0Aw%2048%2048%20128%2048%200%0Aw%20128%2048%20432%2048%200%0Aw%20432%2048%20480%2048%200%0Aw%20480%2048%20512%2048%200%0A162%20128%2048%20128%20112%202%20default-led%201%200%200%200.001%0Ar%20128%20112%20128%20192%200%201000%0Aw%20128%20192%20128%20208%200%0At%2096%20224%20128%20224%200%201%200%200%20400%20default%0Ag%20128%20240%20128%20272%200%200%0A162%20432%2048%20432%20112%202%20default-led%201%200%200%200.001%0Ar%20432%20112%20432%20144%200%201000%0As%20432%20144%20432%20192%200%200%20false%0As%20432%20144%20352%20144%200%201%20false%0Aw%20352%20144%20352%20112%200%0Aw%20352%20112%20176%20112%200%0Aw%20176%20112%20176%20192%200%0Aw%20432%20192%20432%20208%200%0Ar%20480%2048%20480%20160%200%2022000%0Aw%20480%20160%20480%20192%200%0Aw%20480%20192%20432%20192%200%0At%20464%20224%20432%20224%200%201%200%200%20400%20default%0Ag%20432%20240%20432%20272%200%200%0Ar%2048%2048%2048%20160%200%20100000%0Aw%2048%20160%2048%20224%200%0Aw%2048%20224%2096%20224%200%0Ar%20512%2048%20512%20160%200%20100000%0Aw%20512%20160%20512%20224%200%0Aw%20512%20224%20464%20224%200%0Aw%20128%20192%20176%20192%200%0A209%20176%20192%20256%20192%200%200.00001%200.3%200.3%201%0Aw%20256%20192%20256%20288%200%0Aw%20256%20288%20512%20288%200%0Aw%20512%20288%20512%20224%200%0A209%20384%20192%20304%20192%200%200.00001%200%200%201%0Aw%20384%20192%20432%20192%200%0Aw%20304%20192%20304%20304%200%0Aw%20304%20304%2048%20304%200%0Aw%2048%20304%2048%20224%200%0Ax%20440%20174%20470%20174%204%2013%20ALT%0Ax%20362%20136%20400%20136%204%2013%20SYNC%0Ax%20200%20368%20260%20368%204%2013%20SJ1%3A%5Csclose%5CsONE%5Cspad%5Cs%28ALT%5Csor%5CsSYNC%29%2C%5Csnever%5Csboth%0A)
+- [Run SYNC mode live](https://www.falstad.com/circuit/circuitjs.html?cct=%24%201%200.0001%203.6%2050%205%2050%205e-11%0AR%2048%2048%2048%2016%200%200%2040%203%200%200%200.5%0Aw%2048%2048%20128%2048%200%0Aw%20128%2048%20432%2048%200%0Aw%20432%2048%20480%2048%200%0Aw%20480%2048%20512%2048%200%0A162%20128%2048%20128%20112%202%20default-led%201%200%200%200.001%0Ar%20128%20112%20128%20192%200%201000%0Aw%20128%20192%20128%20208%200%0At%2096%20224%20128%20224%200%201%200%200%20400%20default%0Ag%20128%20240%20128%20272%200%200%0A162%20432%2048%20432%20112%202%20default-led%201%200%200%200.001%0Ar%20432%20112%20432%20144%200%201000%0As%20432%20144%20432%20192%200%201%20false%0As%20432%20144%20352%20144%200%200%20false%0Aw%20352%20144%20352%20112%200%0Aw%20352%20112%20176%20112%200%0Aw%20176%20112%20176%20192%200%0Aw%20432%20192%20432%20208%200%0Ar%20480%2048%20480%20160%200%2022000%0Aw%20480%20160%20480%20192%200%0Aw%20480%20192%20432%20192%200%0At%20464%20224%20432%20224%200%201%200%200%20400%20default%0Ag%20432%20240%20432%20272%200%200%0Ar%2048%2048%2048%20160%200%20100000%0Aw%2048%20160%2048%20224%200%0Aw%2048%20224%2096%20224%200%0Ar%20512%2048%20512%20160%200%20100000%0Aw%20512%20160%20512%20224%200%0Aw%20512%20224%20464%20224%200%0Aw%20128%20192%20176%20192%200%0A209%20176%20192%20256%20192%200%200.00001%200.3%200.3%201%0Aw%20256%20192%20256%20288%200%0Aw%20256%20288%20512%20288%200%0Aw%20512%20288%20512%20224%200%0A209%20384%20192%20304%20192%200%200.00001%200%200%201%0Aw%20384%20192%20432%20192%200%0Aw%20304%20192%20304%20304%200%0Aw%20304%20304%2048%20304%200%0Aw%2048%20304%2048%20224%200%0Ax%20440%20174%20470%20174%204%2013%20ALT%0Ax%20362%20136%20400%20136%204%2013%20SYNC%0Ax%20200%20368%20260%20368%204%2013%20SJ1%3A%5Csclose%5CsONE%5Cspad%5Cs%28ALT%5Csor%5CsSYNC%29%2C%5Csnever%5Csboth%0A)
+
+GitHub can't embed the live simulator inside a README. [`docs/simulation.html`](docs/simulation.html) embeds it in a page, so it plays inline if you turn on GitHub Pages for this repo.
+
+<p align="center"><img src="docs/images/timing.png" alt="LED timing in ALT and SYNC modes" width="80%"></p>
+
+The timing above is the idealised version. In practice, BC547 gain and capacitor tolerance (often ±20%) shift the timing a little, and the two halves may not be exactly equal.
+
+## Hardware overview
+
+| Item | Value |
+|---|---|
+| Board size | 40.0 × 40.0 mm cat outline |
+| Layers | 2 |
+| Power | 1 × CR2032 (3 V lithium coin cell), switched by SW1 |
+| LED current | Roughly 1 mA per lit LED (3 V − LED drop, through 1 kΩ). Gentle on the coin cell, but not very bright in daylight |
+| Keychain hole | 3.2 mm plated hole, 5.6 mm ring, in the left ear |
+| Front silkscreen | Cat face, മേക്കർ പൂച്ച in a hand-lettered style, TinkerSpace wordmark, Lion Circuits logo |
+| Back silkscreen | "MY NAME IS" write-on plate, ALT / SYNC jumper labels |
+| PCB fab | Lion Circuits |
+| EDA tool | EasyEDA Standard (schematic first, PCB derived from it) |
+
+## Bill of materials
+
+All parts are through-hole. Links and prices are from [etstore.in](https://www.etstore.in/) (Emerging Technologies), checked on 11 Dec 2026. Prices change, so check the store before ordering.
+
+| Ref | Qty | Part | Footprint on the PCB | etstore.in | Price each |
+|---|---|---|---|---|---|
+| Q1, Q2 | 2 | BC547B NPN transistor, TO-92 | TO-92, 2.54 mm pitch | [BC547B CDIL](https://www.etstore.in/products/a1190) | ₹0.92 |
+| LED1, LED2 | 2 | 5 mm green LED (diffused looks best as eyes) | 5 mm, 2.54 mm pitch | [5 mm green diffused](https://www.etstore.in/products/g7007) | ₹0.57 |
+| R3, R4 | 2 | 1 kΩ resistor | 7.2 mm lead spacing ¹ | [1 kΩ 0.25 W CFR](https://www.etstore.in/products/d11420) | ₹0.14 |
+| R1, R2 | 2 | 100 kΩ resistor | 7.2 mm lead spacing ¹ | [100 kΩ 0.25 W CFR](https://www.etstore.in/products/d10078) | ₹0.50 |
+| R5 | 1 | 22 kΩ resistor | 7.2 mm lead spacing ¹ | [22 kΩ 0.25 W CFR](https://www.etstore.in/products/d10074) | ₹0.50 |
+| C1, C2 | 2 | 10 µF 16 V electrolytic | 4 mm body, 1.5 mm pitch | [10 µF 16 V 4 × 5.4 mm](https://www.etstore.in/products/a2567) | ₹1.82 |
+| BT1 | 1 | CR2032 holder, through-hole (BS-2-1 style) | 20 mm pin spacing ² | [CR2032 socket holder](https://www.etstore.in/products/b8044) | ₹3.98 |
+| SW1 | 1 | SS-12D00 SPDT slide switch | 3 pins, 2.5 mm pitch | [SS-12D00](https://www.etstore.in/products/b8021) ³ | ₹3.30 |
+| | 1 | CR2032 coin cell | | [CR2032 3 V](https://www.etstore.in/products/b8042) | ₹12.74 |
+| SJ1 | | Solder jumper on the PCB, no part needed | | | |
+
+**About ₹28 per badge** in parts, well inside the ₹50 to 60 budget (the PCB is sponsored by Lion Circuits).
+
+1. The resistor footprint is sized for small 1/6 W resistors. Standard ¼ W resistors fit if you bend the leads right at the body, or mount them standing up.
+2. Check that the holder's two pins are 20 mm apart before buying in bulk.
+3. The SS-12D00 was **out of stock** on etstore.in when we checked. Other 3-pin slide switches there have different pin spacing, so either wait for a restock or buy the SS-12D00 elsewhere.
+
+## Assembly
+
+Only the two LEDs go on the front. Everything else is soldered on the **back** (the side with the "MY NAME IS" plate), with leads poking through to the front.
+
+1. **Pick the blink mode:** bridge SJ1 on the back with a blob of solder, between the middle pad and either **ALT** or **SYNC**. Never both.
+2. Solder R1 to R5 on the back. Resistors aren't polarised. Check values: 100 kΩ for R1/R2, 1 kΩ for R3/R4, 22 kΩ for R5.
+3. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
+4. Solder Q1 and Q2 on the back. Match the flat face to the outline on the board.
+5. Solder SW1 (slide switch) and then BT1 (coin-cell holder) on the back. The holder goes last because it covers the middle of the board.
+6. Solder the two LEDs on the front as the cat's eyes. The long leg (anode, +) goes to the + pad.
+7. Trim all leads flush so they don't scratch.
+8. Slide in a CR2032 (+ side up), flip SW1 on, and the cat starts blinking.
+9. Write your name on the "MY NAME IS" plate and thread a keychain through the ear.
+
+**Troubleshooting:** If both LEDs stay on, check SJ1 isn't bridged on both sides. If nothing lights, check the cell orientation and SW1. If one LED never lights, check that LED's polarity and the capacitor polarity.
+
+> ⚠️ **Coin-cell safety:** keep CR2032 cells and finished badges away from small children. A swallowed coin cell can cause serious internal burns within hours. If you think a cell has been swallowed, get medical help immediately.
+
+## Ordering the PCB
+
+Upload the Gerber zip from [`hardware/gerber/`](hardware/gerber/) to Lion Circuits (or any PCB fab). Use 2 layers, 1.6 mm FR-4, a 40 × 40 mm board, blue solder mask and white silkscreen.
+
+## Credits
+
+- Badge design: Salman Faris ([@salmanfarisvp](https://github.com/salmanfarisvp))
+- Made for the TinkerSpace Space Carnival, Kochi
+- PCBs by Lion Circuits
+- Circuit checked in the [Falstad circuit simulator](https://www.falstad.com/circuit/)
+- The title's hand-lettered style is based on the [Chilanka](https://gitlab.com/smc/fonts/chilanka) Malayalam font (SIL Open Font License) by the Swathanthra Malayalam Computing (SMC) community
+- The TinkerSpace and Lion Circuits names and logos belong to their owners
