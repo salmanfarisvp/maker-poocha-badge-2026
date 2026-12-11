@@ -130,8 +130,13 @@ Only the two LEDs go on the front. Everything else is soldered on the **back** (
 The badge doubles as a desk toy: [`hardware/case/maker-poocha-body.stl`](hardware/case/maker-poocha-body.stl) is a sitting cat body, and the badge slides into the slot on top as the head. It has front paws, back legs and a tail that wraps round the right side.
 
 <p align="center">
-  <img src="docs/images/case-with-badge.png" alt="Badge standing in the printed cat body" width="90%">
+  <img src="docs/images/case-hero.png" alt="Assembled badge standing in the printed cat body" width="60%">
 </p>
+<p align="center">
+  <img src="docs/images/case-with-badge.png" alt="Front, side and back views of the badge in the cat body" width="100%">
+</p>
+
+The renders use the board's real Gerber layers (copper, mask, silkscreen and drills) and simple models of the parts, so the fit shown is the fit you'll get. The bare body is in [`docs/images/case-body.png`](docs/images/case-body.png).
 
 - **Size:** 44 × 32 × 20 mm, about 12 cm³ of plastic.
 - **Printing:** print it standing on its flat base, with the slot facing up. PLA at 0.2 mm layers is fine. You shouldn't need supports.
