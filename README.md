@@ -29,7 +29,7 @@ A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take tur
 | All through-hole parts, no microcontroller | 13 THT parts; the blinking is analog |
 | Slide switch | SW1, SS-12D00 on the back |
 | Plated keychain hole | 3.2 mm plated hole in the left ear (5.6 mm ring) |
-| Parts budget ₹50 to 60 | About ₹28 in parts at etstore.in prices (see [BOM](#bill-of-materials)) |
+| Parts budget ₹50 to 60 | About ₹27 in parts (see [BOM](#bill-of-materials)) |
 | TinkerSpace and Lion Circuits logos | Both on the front paws |
 
 ## How it works
@@ -85,7 +85,7 @@ The timing above is the idealised version. In practice, BC547 gain and capacitor
 
 ## Bill of materials
 
-All parts are through-hole. Links and prices are from [etstore.in](https://www.etstore.in/) (Emerging Technologies), checked on 11 Dec 2026. Prices change, so check the store before ordering.
+All parts are through-hole. Everything except the slide switch comes from [etstore.in](https://www.etstore.in/) (Emerging Technologies); the switch comes from [Robu](https://robu.in/). Prices were checked on 11 Dec 2026 and change often, so check the stores before ordering.
 
 | Ref | Qty | Part | Footprint on the PCB | etstore.in | Price each |
 |---|---|---|---|---|---|
@@ -96,15 +96,15 @@ All parts are through-hole. Links and prices are from [etstore.in](https://www.e
 | R5 | 1 | 22 kΩ resistor | 7.2 mm lead spacing ¹ | [22 kΩ 0.25 W CFR](https://www.etstore.in/products/d10074) | ₹0.50 |
 | C1, C2 | 2 | 10 µF 16 V electrolytic | 4 mm body, 1.5 mm pitch | [10 µF 16 V 4 × 5.4 mm](https://www.etstore.in/products/a2567) | ₹1.82 |
 | BT1 | 1 | CR2032 holder, through-hole (BS-2-1 style) | 20 mm pin spacing ² | [CR2032 socket holder](https://www.etstore.in/products/b8044) | ₹3.98 |
-| SW1 | 1 | SS-12D00 SPDT slide switch | 3 pins, 2.5 mm pitch | [SS-12D00](https://www.etstore.in/products/b8021) ³ | ₹3.30 |
+| SW1 | 1 | SS-12D00 SPDT slide switch, vertical | 3 pins, 2.5 mm pitch | [Robu: SS-12D00 1P2T](https://robu.in/product/1-month-warranty-255/) ³ | ₹1.61 |
 | | 1 | CR2032 coin cell | | [CR2032 3 V](https://www.etstore.in/products/b8042) | ₹12.74 |
 | SJ1 | | Solder jumper on the PCB, no part needed | | | |
 
-**About ₹28 per badge** in parts, well inside the ₹50 to 60 budget (the PCB is sponsored by Lion Circuits).
+**About ₹27 per badge** in parts, well inside the ₹50 to 60 budget (the PCB is sponsored by Lion Circuits).
 
 1. The resistor footprint is sized for small 1/6 W resistors. Standard ¼ W resistors fit if you bend the leads right at the body, or mount them standing up.
 2. Check that the holder's two pins are 20 mm apart before buying in bulk.
-3. The SS-12D00 was **out of stock** on etstore.in when we checked. Other 3-pin slide switches there have different pin spacing, so either wait for a restock or buy the SS-12D00 elsewhere.
+3. The SS-12D00 is out of stock on etstore.in, so buy it from Robu. Robu's page title says SS-12D00, but its spec list mentions a different model (SS23D14), so check the photo or order a few first. [Sharvi Electronics](https://sharvielectronics.com/product/ss-12d00-mini-spdt-slide-switch-vertical-pcb-mountable/) also sells it. Other slide switches on etstore.in have different pin spacing and won't fit.
 
 ## Assembly
 
@@ -113,7 +113,7 @@ Only the two LEDs go on the front. Everything else is soldered on the **back** (
 1. **Pick the blink mode:** bridge SJ1 on the back with a blob of solder, between the middle pad and either **ALT** or **SYNC**. Never both.
 2. Solder R1 to R5 on the back. Resistors aren't polarised. Check values: 100 kΩ for R1/R2, 1 kΩ for R3/R4, 22 kΩ for R5.
 3. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
-4. Solder Q1 and Q2 on the back. Match the flat face to the outline on the board.
+4. Solder Q1 and Q2 on the back. Match the flat face to the straight edge of the outline on the board; on both, the flat face points toward the middle of the board. With the flat face toward you and the legs down, a BC547's legs are C, B, E from left to right, which matches the pads.
 5. Solder SW1 (slide switch) and then BT1 (coin-cell holder) on the back. The holder goes last because it covers the middle of the board.
 6. Solder the two LEDs on the front as the cat's eyes. The long leg (anode, +) goes to the + pad.
 7. Trim all leads flush so they don't scratch.
