@@ -27,7 +27,7 @@ A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take tur
 | Board size 40 × 40 mm | Cat outline fits exactly in 40.0 × 40.0 mm |
 | CR2032 coin cell | BS-2-1 through-hole holder on the back |
 | All through-hole parts, no microcontroller | 13 THT parts; the blinking is analog |
-| Slide switch | SW1, SS-12D00 on the back |
+| Slide switch | SW1, SS-12D00, top-centre on the back |
 | Plated keychain hole | 3.2 mm plated hole in the left ear (5.6 mm ring) |
 | Parts budget ₹50 to 60 | About ₹27 in parts (see [BOM](#bill-of-materials)) |
 | TinkerSpace and Lion Circuits logos | Both on the front paws |
@@ -79,7 +79,7 @@ The timing above is the idealised version. In practice, BC547 gain and capacitor
 | LED current | Roughly 1 mA per lit LED (3 V − LED drop, through 1 kΩ). Gentle on the coin cell, but not very bright in daylight |
 | Keychain hole | 3.2 mm plated hole, 5.6 mm ring, in the left ear |
 | Front silkscreen | Cat face, മേക്കർ പൂച്ച in a hand-lettered style, TinkerSpace wordmark, Lion Circuits logo |
-| Back silkscreen | "MY NAME IS" write-on plate, ALT / SYNC jumper labels |
+| Back silkscreen | "NAME" write-on box for your initials, ALT / SYNC jumper labels |
 | PCB fab | Lion Circuits |
 | EDA tool | EasyEDA Standard (schematic first, PCB derived from it) |
 
@@ -108,17 +108,17 @@ All parts are through-hole. Everything except the slide switch comes from [etsto
 
 ## Assembly
 
-Only the two LEDs go on the front. Everything else is soldered on the **back** (the side with the "MY NAME IS" plate), with leads poking through to the front.
+Only the two LEDs go on the front. Everything else is soldered on the **back** (the side with the coin-cell holder), with leads poking through to the front.
 
 1. **Pick the blink mode:** bridge SJ1 on the back with a blob of solder, between the middle pad and either **ALT** or **SYNC**. Never both.
 2. Solder R1 to R5 on the back. Resistors aren't polarised. Check values: 100 kΩ for R1/R2, 1 kΩ for R3/R4, 22 kΩ for R5.
 3. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
 4. Solder Q1 and Q2 on the back. Match the flat face to the straight edge of the outline on the board; on both, the flat face points toward the middle of the board. With the flat face toward you and the legs down, a BC547's legs are C, B, E from left to right, which matches the pads.
-5. Solder SW1 (slide switch) and then BT1 (coin-cell holder) on the back. The holder goes last because it covers the middle of the board.
+5. Solder SW1 (slide switch, top-centre just above the holder) and then BT1 (coin-cell holder) on the back. The holder goes last because it covers the middle of the board. Its three pins show on the front between the cat's forehead stripes.
 6. Solder the two LEDs on the front as the cat's eyes. The long leg (anode, +) goes to the + pad.
 7. Trim all leads flush so they don't scratch.
 8. Slide in a CR2032 (+ side up), flip SW1 on, and the cat starts blinking.
-9. Write your name on the "MY NAME IS" plate and thread a keychain through the ear.
+9. Write your initials in the "NAME" box on the back and thread a keychain through the ear.
 
 **Troubleshooting:** If both LEDs stay on, check SJ1 isn't bridged on both sides. If nothing lights, check the cell orientation and SW1. If one LED never lights, check that LED's polarity and the capacitor polarity.
 
