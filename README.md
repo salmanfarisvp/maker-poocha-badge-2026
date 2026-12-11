@@ -13,7 +13,7 @@
 
 **Repository:** [github.com/tinkerhub/maker-poocha-badge-2026](https://github.com/tinkerhub/maker-poocha-badge-2026)  ·  **Gerbers:** [download zip](hardware/gerber/maker-poocha-badge-2026-gerber.zip)  ·  **Simulation:** [docs/simulation.html](docs/simulation.html)
 
-A 40 × 40 mm cat-shaped PCB badge for the TinkerSpace **Space Carnival** badge contest. The cat's eyes are two green LEDs that blink on their own, driven by a classic two-transistor circuit. There's no microcontroller and no code: just resistors, capacitors and a CR2032 coin cell.
+A 40 × 40 mm cat-shaped PCB badge for the TinkerSpace **Space Carnival** [badge contest](https://space-carnival-psi.vercel.app/badge/). The cat's eyes are two green LEDs that blink on their own, driven by a classic two-transistor circuit. There's no microcontroller and no code: just resistors, capacitors and a CR2032 coin cell.
 
 A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take turns, like a wink) or **SYNC** (both blink together).
 
@@ -51,6 +51,23 @@ maker-poocha-badge-2026/
 | Simulation page | [`docs/simulation.html`](docs/simulation.html) |
 | Renders and diagrams | [`docs/images/`](docs/images/) |
 
+## The Space Carnival badge contest
+
+This PCB was designed for the [**Badge Design Competition**](https://space-carnival-psi.vercel.app/badge/) run by TinkerSpace Kochi for the next Space Carnival. The contest asks makers to design the event's official PCB badge. The winning design is made for every attendee, who solders their own.
+
+The brief, in short:
+
+- **Budget:** under ₹60 in parts per badge, battery included. The PCB is sponsored by [Lion Circuits](https://www.lioncircuits.com/) and isn't counted.
+- **Size:** fits inside 40 × 40 mm, in any shape.
+- **Power:** a 3 V coin cell or USB.
+- **Assembly:** a real soldering experience for attendees; through-hole is recommended.
+- **Theme:** local maker culture: Kerala, Kochi, its communities, language and stories.
+- **Manufacturing:** made by Lion Circuits, within their capabilities.
+- **Submission:** a public GitHub repo with the schematic, Gerbers, a BOM priced at 300 units with source links, a render or photo, and a README.
+- **Judging:** creativity 25 %, usability 25 %, design 20 %, theme 15 %, soldering experience 15 %.
+
+Maker Poocha answers the theme with a Kerala cat and a Malayalam name (പൂച്ച, *poocha*, means cat). It answers the soldering brief with 13 through-hole parts and no microcontroller.
+
 ## Contest rules this badge meets
 
 | Rule | Maker Cat |
@@ -60,7 +77,7 @@ maker-poocha-badge-2026/
 | All through-hole parts, no microcontroller | 13 THT parts; the blinking is analog |
 | Slide switch | SW1, SS-12D00, top-centre on the back |
 | Plated keychain hole | 3.2 mm plated hole in the left ear (4.6 mm ring), drawn as the knot of a silkscreen bow |
-| Parts budget ₹50 to 60 | About ₹27 in parts (see [BOM](#bill-of-materials)) |
+| Parts budget under ₹60 | About ₹27 in parts (see [BOM](#bill-of-materials)) |
 | TinkerSpace and Lion Circuits logos | Both on the front paws |
 
 ## How it works
@@ -131,7 +148,7 @@ All parts are through-hole. Everything except the slide switch comes from [etsto
 | | 1 | CR2032 coin cell | | [CR2032 3 V](https://www.etstore.in/products/b8042) | ₹12.74 |
 | SJ1 | | Solder jumper on the PCB, no part needed | | | |
 
-**About ₹27 per badge** in parts, well inside the ₹50 to 60 budget (the PCB is sponsored by Lion Circuits).
+**About ₹27 per badge** in parts, well inside the ₹60 budget (the PCB is sponsored by Lion Circuits).
 
 1. The resistor footprint is sized for small 1/6 W resistors. Standard ¼ W resistors fit if you bend the leads right at the body, or mount them standing up.
 2. Check that the holder's two pins are 20 mm apart before buying in bulk.
