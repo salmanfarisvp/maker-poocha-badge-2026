@@ -43,6 +43,7 @@ maker-poocha-badge-2026/
 | 3D-printable cat body (stand) | [`hardware/case/maker-poocha-body.stl`](hardware/case/maker-poocha-body.stl) |
 | 3D-printable back cover (keychain) | [`hardware/case/maker-poocha-back-cover.stl`](hardware/case/maker-poocha-back-cover.stl) |
 | Schematic | [`docs/images/schematic.jpg`](docs/images/schematic.jpg) |
+| Breadboard schematic (physical pin order) | [PNG](docs/images/schematic-breadboard.png), [SVG](docs/images/schematic-breadboard.svg) |
 | Live circuit simulation (ALT mode) | [Open in Falstad](https://www.falstad.com/circuit/circuitjs.html?cct=%24%201%200.0001%203.6%2050%205%2050%205e-11%0AR%2048%2048%2048%2016%200%200%2040%203%200%200%200.5%0Aw%2048%2048%20128%2048%200%0Aw%20128%2048%20432%2048%200%0Aw%20432%2048%20480%2048%200%0Aw%20480%2048%20512%2048%200%0A162%20128%2048%20128%20112%202%20default-led%201%200%200%200.001%0Ar%20128%20112%20128%20192%200%201000%0Aw%20128%20192%20128%20208%200%0At%2096%20224%20128%20224%200%201%200%200%20400%20default%0Ag%20128%20240%20128%20272%200%200%0A162%20432%2048%20432%20112%202%20default-led%201%200%200%200.001%0Ar%20432%20112%20432%20144%200%201000%0As%20432%20144%20432%20192%200%200%20false%0As%20432%20144%20352%20144%200%201%20false%0Aw%20352%20144%20352%20112%200%0Aw%20352%20112%20176%20112%200%0Aw%20176%20112%20176%20192%200%0Aw%20432%20192%20432%20208%200%0Ar%20480%2048%20480%20160%200%2022000%0Aw%20480%20160%20480%20192%200%0Aw%20480%20192%20432%20192%200%0At%20464%20224%20432%20224%200%201%200%200%20400%20default%0Ag%20432%20240%20432%20272%200%200%0Ar%2048%2048%2048%20160%200%20100000%0Aw%2048%20160%2048%20224%200%0Aw%2048%20224%2096%20224%200%0Ar%20512%2048%20512%20160%200%20100000%0Aw%20512%20160%20512%20224%200%0Aw%20512%20224%20464%20224%200%0Aw%20128%20192%20176%20192%200%0A209%20176%20192%20256%20192%200%200.00001%200.3%200.3%201%0Aw%20256%20192%20256%20288%200%0Aw%20256%20288%20512%20288%200%0Aw%20512%20288%20512%20224%200%0A209%20384%20192%20304%20192%200%200.00001%200%200%201%0Aw%20384%20192%20432%20192%200%0Aw%20304%20192%20304%20304%200%0Aw%20304%20304%2048%20304%200%0Aw%2048%20304%2048%20224%200%0Ax%20440%20174%20470%20174%204%2013%20ALT%0Ax%20362%20136%20400%20136%204%2013%20SYNC%0Ax%20200%20368%20260%20368%204%2013%20SJ1%3A%5Csclose%5CsONE%5Cspad%5Cs%28ALT%5Csor%5CsSYNC%29%2C%5Csnever%5Csboth%0A) |
 | Live circuit simulation (SYNC mode) | [Open in Falstad](https://www.falstad.com/circuit/circuitjs.html?cct=%24%201%200.0001%203.6%2050%205%2050%205e-11%0AR%2048%2048%2048%2016%200%200%2040%203%200%200%200.5%0Aw%2048%2048%20128%2048%200%0Aw%20128%2048%20432%2048%200%0Aw%20432%2048%20480%2048%200%0Aw%20480%2048%20512%2048%200%0A162%20128%2048%20128%20112%202%20default-led%201%200%200%200.001%0Ar%20128%20112%20128%20192%200%201000%0Aw%20128%20192%20128%20208%200%0At%2096%20224%20128%20224%200%201%200%200%20400%20default%0Ag%20128%20240%20128%20272%200%200%0A162%20432%2048%20432%20112%202%20default-led%201%200%200%200.001%0Ar%20432%20112%20432%20144%200%201000%0As%20432%20144%20432%20192%200%201%20false%0As%20432%20144%20352%20144%200%200%20false%0Aw%20352%20144%20352%20112%200%0Aw%20352%20112%20176%20112%200%0Aw%20176%20112%20176%20192%200%0Aw%20432%20192%20432%20208%200%0Ar%20480%2048%20480%20160%200%2022000%0Aw%20480%20160%20480%20192%200%0Aw%20480%20192%20432%20192%200%0At%20464%20224%20432%20224%200%201%200%200%20400%20default%0Ag%20432%20240%20432%20272%200%200%0Ar%2048%2048%2048%20160%200%20100000%0Aw%2048%20160%2048%20224%200%0Aw%2048%20224%2096%20224%200%0Ar%20512%2048%20512%20160%200%20100000%0Aw%20512%20160%20512%20224%200%0Aw%20512%20224%20464%20224%200%0Aw%20128%20192%20176%20192%200%0A209%20176%20192%20256%20192%200%200.00001%200.3%200.3%201%0Aw%20256%20192%20256%20288%200%0Aw%20256%20288%20512%20288%200%0Aw%20512%20288%20512%20224%200%0A209%20384%20192%20304%20192%200%200.00001%200%200%201%0Aw%20384%20192%20432%20192%200%0Aw%20304%20192%20304%20304%200%0Aw%20304%20304%2048%20304%200%0Aw%2048%20304%2048%20224%200%0Ax%20440%20174%20470%20174%204%2013%20ALT%0Ax%20362%20136%20400%20136%204%2013%20SYNC%0Ax%20200%20368%20260%20368%204%2013%20SJ1%3A%5Csclose%5CsONE%5Cspad%5Cs%28ALT%5Csor%5CsSYNC%29%2C%5Csnever%5Csboth%0A) |
 | Renders and diagrams | [`docs/images/`](docs/images/) |
@@ -76,6 +77,23 @@ Maker Poocha answers the theme with a Kerala cat and a Malayalam name (പൂച
 | Parts budget under ₹60 | About ₹27 in parts (see [BOM](#bill-of-materials)) |
 | TinkerSpace and Lion Circuits logos | Both on the front paws |
 
+## Schematics
+
+### Circuit schematic
+
+<p align="center"><img src="docs/images/schematic.jpg" alt="Maker Poocha circuit schematic in EasyEDA" width="100%"></p>
+
+### Breadboard schematic
+
+This is the same circuit for testing on a breadboard. Each part is drawn as the real component, with its legs in physical order.
+
+<p align="center"><img src="docs/images/schematic-breadboard.png" alt="Breadboard schematic with parts drawn in physical pin order" width="100%"></p>
+
+- **BC547:** with the flat face toward you and the legs down, the legs are C, B, E from left to right.
+- **LEDs and capacitors:** the long leg is +. C1 and C2 face opposite ways.
+- **SJ1:** use one jumper wire from LED2's short leg, to Q2's collector for ALT or Q1's collector for SYNC. Never connect both.
+- **SW1:** optional on a breadboard. Without it, connect battery + straight to the + rail.
+
 ## How it works
 
 The eyes are driven by an **astable multivibrator**: two BC547 transistors that keep switching each other on and off. Each transistor's collector is coupled to the other transistor's base through a 10 µF capacitor.
@@ -85,7 +103,13 @@ The eyes are driven by an **astable multivibrator**: two BC547 transistors that 
 3. C1 now charges slowly through the 100 kΩ resistor R2. When Q2's base climbs back to about 0.6 V, Q2 turns on.
 4. Q2's collector drops, and C2 passes that drop to Q1's base, turning Q1 off. Now the same thing happens on the other side through R1.
 
-Each side stays on for about **t ≈ 0.693 × R × C = 0.693 × 100 kΩ × 10 µF ≈ 0.69 s**, so one full blink cycle takes about 1.4 s. Bigger capacitors or base resistors give a slower blink.
+As a rule of thumb, each side stays on for about **t ≈ 0.693 × R × C = 0.693 × 100 kΩ × 10 µF ≈ 0.69 s**, so one full blink cycle takes about 1.4 s. Bigger capacitors or base resistors give a slower blink.
+
+In the real circuit the two halves aren't equal. While a transistor is off, its collector doesn't rise all the way to 3 V, so its capacitor passes on a smaller drop. Our simulation gives about 0.4 s for LED1 and 0.7 s for LED2, or about 1.1 s per cycle.
+
+<p align="center"><img src="docs/images/how-blink-works.gif" alt="Animation of ALT mode: Q1 and Q2 switch each other on and off as C1 and C2 refill, so the LEDs take turns" width="100%"></p>
+
+Orange is the capacitor refilling, and green is LED current.
 
 ### ALT and SYNC (solder jumper SJ1)
 
@@ -96,7 +120,26 @@ LED1 always hangs off Q1's collector. LED2's cathode goes to the middle pad of S
 
 In SYNC mode, LED2 no longer loads Q2. R5 (22 kΩ) keeps Q2's collector pulled up so the oscillator keeps running in both modes.
 
+<p align="center"><img src="docs/images/how-sync-works.gif" alt="Animation of SYNC mode: both LEDs hang off Q1's collector, so they light and go dark together" width="100%"></p>
+
 > ⚠️ Bridge **one** side of SJ1 only. If you bridge both, Q1 and Q2's collectors are tied together and the circuit stops oscillating.
+
+### Choosing the resistors and capacitors
+
+- **LED1's on time** is set by R2 × C1.
+- **LED2's on time** in ALT is set by R1 × C2. In SYNC, this is how long both eyes stay dark.
+- Bigger values blink slower and smaller values blink faster.
+
+<p align="center"><img src="docs/images/how-rc-values-work.gif" alt="Animation comparing blink speed for four sets of resistor and capacitor values" width="100%"></p>
+
+| R1 | R2 | C1, C2 | LED1 on | LED2 on (ALT) | Full cycle |
+|---|---|---|---|---|---|
+| 100 kΩ | 100 kΩ | 10 µF (badge) | 0.4 s | 0.7 s | 1.1 s |
+| 47 kΩ | 47 kΩ | 10 µF | 0.2 s | 0.3 s | 0.5 s |
+| 100 kΩ | 100 kΩ | 22 µF | 0.9 s | 1.5 s | 2.4 s |
+| 47 kΩ | 100 kΩ | 10 µF | 0.4 s | 0.3 s | 0.7 s |
+
+These times come from a simulation with a 3 V supply and typical BC547 and 2 V green LED values. Real parts will vary.
 
 ### Simulation
 
