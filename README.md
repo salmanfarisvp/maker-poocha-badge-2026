@@ -35,6 +35,7 @@ maker-poocha-badge-2026/
 │       └── maker-poocha-back-cover.stl          back cover with keychain hole
 └── docs/
     ├── index.html                illustrated assembly guide (GitHub Pages)
+    ├── maker-poocha-assembly-guide.pdf   printable A4 version
     └── images/                   renders, schematic, timing and case pictures
 ```
 
@@ -43,6 +44,7 @@ maker-poocha-badge-2026/
 | What | File |
 |---|---|
 | Assembly guide | [tinkerhub.github.io/maker-poocha-badge-2026](https://tinkerhub.github.io/maker-poocha-badge-2026/) (source: [`docs/index.html`](docs/index.html)) |
+| Assembly guide, printable | [PDF, A4](docs/maker-poocha-assembly-guide.pdf) |
 | Gerber files (fab-ready zip) | [`hardware/gerber/maker-poocha-badge-2026-gerber.zip`](hardware/gerber/maker-poocha-badge-2026-gerber.zip) |
 | 3D-printable cat body (stand) | [`hardware/case/maker-poocha-body.stl`](hardware/case/maker-poocha-body.stl) |
 | 3D-printable back cover (keychain) | [`hardware/case/maker-poocha-back-cover.stl`](hardware/case/maker-poocha-back-cover.stl) |
@@ -113,7 +115,7 @@ In the real circuit the two halves aren't equal. While a transistor is off, its 
 
 <p align="center"><img src="docs/images/how-blink-works.gif" alt="Animation of ALT mode: Q1 and Q2 switch each other on and off as C1 and C2 refill, so the LEDs take turns" width="100%"></p>
 
-Orange is the capacitor refilling, and green is LED current.
+Green is LED current. Orange is the capacitor's charging current, which is far smaller. Steady DC can't pass through a capacitor: charge builds up on one plate and pushes an equal amount off the other, so current flows on both sides while nothing crosses the gap.
 
 ### ALT and SYNC (solder jumper SJ1)
 
