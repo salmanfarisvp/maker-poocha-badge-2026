@@ -232,7 +232,7 @@ Only the two LEDs go on the front. Everything else is soldered on the **back** (
 7. Trim all leads flush so they don't scratch.
 8. Slide in a CR2032 (+ side up), flip SW1 on, and the cat starts blinking.
 9. Sign the "NAME" box on the back with a fine permanent marker and thread a keychain through the ear.
-10. Take a photo or a short video, share it with **#makerpoocha**, and tag us and our PCB sponsor Lion Circuits. Instagram: [@tinkerspace.kochi](https://www.instagram.com/tinkerspace.kochi/) and [@lioncircuits](https://www.instagram.com/lioncircuits/); Facebook: [TinkerHub](https://www.facebook.com/tinkerhub) and [Lion Circuits](https://www.facebook.com/lioncircuits/); X (Twitter): [@tinker_space](https://x.com/tinker_space) and [@LionCircuits](https://x.com/LionCircuits); LinkedIn: [TinkerHub](https://www.linkedin.com/company/tinkerhub/) and [Lion Circuits](https://www.linkedin.com/company/lioncircuits/).
+10. Take a photo or a short video, share it with **#makerpoocha**, and tag us and our PCB sponsor Lion Circuits. Instagram: [@tinkerspace.kochi](https://www.instagram.com/tinkerspace.kochi/) and [@lioncircuits](https://www.instagram.com/lioncircuits/); Facebook: [TinkerHub](https://www.facebook.com/tinkerhub) and [Lion Circuits](https://www.facebook.com/lioncircuits/); X (Twitter): [@TinkerSpaceHQ](https://x.com/TinkerSpaceHQ) and [@LionCircuits](https://x.com/LionCircuits); LinkedIn: [TinkerHub](https://www.linkedin.com/company/tinkerhub/) and [Lion Circuits](https://www.linkedin.com/company/lioncircuits/).
 
 **Troubleshooting:** If both LEDs stay on, check SJ1 isn't bridged on both sides. If nothing lights, check the cell orientation and SW1. If one LED never lights, check that LED's polarity and the capacitor polarity.
 
