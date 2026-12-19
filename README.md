@@ -20,6 +20,8 @@ A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take tur
   <img src="docs/images/render-back.png" alt="Maker Poocha badge, back" width="48%">
 </p>
 
+**Building one?** Follow the illustrated [assembly guide](https://tinkerhub.github.io/maker-poocha-badge-2026/).
+
 ## Repository layout
 
 ```
@@ -32,6 +34,7 @@ maker-poocha-badge-2026/
 │       ├── maker-poocha-body.stl                sitting cat body (desk stand)
 │       └── maker-poocha-back-cover.stl          back cover with keychain hole
 └── docs/
+    ├── index.html                illustrated assembly guide (GitHub Pages)
     └── images/                   renders, schematic, timing and case pictures
 ```
 
@@ -39,6 +42,7 @@ maker-poocha-badge-2026/
 
 | What | File |
 |---|---|
+| Assembly guide | [tinkerhub.github.io/maker-poocha-badge-2026](https://tinkerhub.github.io/maker-poocha-badge-2026/) (source: [`docs/index.html`](docs/index.html)) |
 | Gerber files (fab-ready zip) | [`hardware/gerber/maker-poocha-badge-2026-gerber.zip`](hardware/gerber/maker-poocha-badge-2026-gerber.zip) |
 | 3D-printable cat body (stand) | [`hardware/case/maker-poocha-body.stl`](hardware/case/maker-poocha-body.stl) |
 | 3D-printable back cover (keychain) | [`hardware/case/maker-poocha-back-cover.stl`](hardware/case/maker-poocha-back-cover.stl) |
@@ -193,14 +197,16 @@ All parts are through-hole. Everything except the slide switch comes from [etsto
 
 ## Assembly
 
+For pictures of every step, use the [assembly guide](https://tinkerhub.github.io/maker-poocha-badge-2026/). The short version:
+
 Only the two LEDs go on the front. Everything else is soldered on the **back** (the side with the coin-cell holder), with leads poking through to the front.
 
 1. **Pick the blink mode:** bridge SJ1 on the back with a blob of solder, between the middle pad and either **ALT** or **SYNC**. Never both.
-2. Solder R1 to R5 on the back. Resistors aren't polarised. Check values: 100 kΩ for R1/R2, 1 kΩ for R3/R4, 22 kΩ for R5.
+2. Solder R1 to R5 on the back. Resistors aren't polarised. Check values: 100 kΩ for R1/R2, 1 kΩ for R3/R4, 22 kΩ for R5. In the event kit, the 100 kΩ resistors have a green body, the 1 kΩ blue and the 22 kΩ tan.
 3. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
 4. Solder Q1 and Q2 on the back. Match the flat face to the straight edge of the outline on the board; on both, the flat face points toward the middle of the board. With the flat face toward you and the legs down, a BC547's legs are C, B, E from left to right, which matches the pads.
-5. Solder SW1 (slide switch, top-centre just above the holder) and then BT1 (coin-cell holder) on the back. The holder goes last because it covers the middle of the board. Its three pins show on the front between the cat's forehead stripes.
-6. Solder the two LEDs on the front as the cat's eyes. The long leg (anode, +) goes to the + pad.
+5. Solder SW1 (slide switch, top-centre) on the back.
+6. Solder the two LEDs on the front as the cat's eyes. In both eyes, the long leg (anode, +) goes in the right-hand hole, seen from the front. The flat side of the LED faces the short white line. Trim the leads, then solder BT1 (coin-cell holder) on the back with its + pin in the top hole. The holder goes last because it covers the middle of the board.
 7. Trim all leads flush so they don't scratch.
 8. Slide in a CR2032 (+ side up), flip SW1 on, and the cat starts blinking.
 9. Write your initials in the "NAME" box on the back and thread a keychain through the ear.
