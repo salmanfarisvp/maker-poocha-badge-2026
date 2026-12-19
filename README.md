@@ -11,7 +11,7 @@
 
 # Maker Poocha Badge 2026 (മേക്കർ പൂച്ച)
 
-A 40 × 40 mm cat-shaped PCB badge for the TinkerSpace **Space Carnival** [badge contest](https://space-carnival-psi.vercel.app/badge/). The cat's eyes are two LEDs (red in these pictures, green also works) that blink on their own, driven by a classic two-transistor circuit. There's no microcontroller and no code: just resistors, capacitors and a CR2032 coin cell.
+A 40 × 40 mm cat-shaped PCB badge for the TinkerSpace **Space Carnival** [badge contest](https://space-carnival-psi.vercel.app/badge/). The cat's eyes are two green LEDs that blink on their own, driven by a classic two-transistor circuit. There's no microcontroller and no code: just resistors, capacitors and a CR2032 coin cell.
 
 A solder jumper on the back picks how the eyes blink: **ALT** (the eyes take turns, like a wink) or **SYNC** (both blink together).
 
