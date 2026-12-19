@@ -179,7 +179,7 @@ All parts are through-hole. Everything except the slide switch comes from [etsto
 | Ref | Qty | Part | Footprint on the PCB | etstore.in | Price each |
 |---|---|---|---|---|---|
 | Q1, Q2 | 2 | BC547B NPN transistor, TO-92 | TO-92, 2.54 mm pitch | [BC547B CDIL](https://www.etstore.in/products/a1190) | ₹0.92 |
-| LED1, LED2 | 2 | 5 mm green LED (diffused looks best as eyes) | 5 mm, 2.54 mm pitch | [5 mm green diffused](https://www.etstore.in/products/g7007) | ₹0.57 |
+| LED1, LED2 | 2 | 5 mm LED, green or red (diffused looks best as eyes) ⁴ | 5 mm, 2.54 mm pitch | [5 mm green diffused](https://www.etstore.in/products/g7007) | ₹0.57 |
 | R3, R4 | 2 | 1 kΩ resistor | 7.2 mm lead spacing ¹ | [1 kΩ 0.25 W CFR](https://www.etstore.in/products/d11420) | ₹0.14 |
 | R1, R2 | 2 | 100 kΩ resistor | 7.2 mm lead spacing ¹ | [100 kΩ 0.25 W CFR](https://www.etstore.in/products/d10078) | ₹0.50 |
 | R5 | 1 | 22 kΩ resistor | 7.2 mm lead spacing ¹ | [22 kΩ 0.25 W CFR](https://www.etstore.in/products/d10074) | ₹0.50 |
@@ -194,6 +194,7 @@ All parts are through-hole. Everything except the slide switch comes from [etsto
 1. The resistor footprint is sized for small 1/6 W resistors. Standard ¼ W resistors fit if you bend the leads right at the body, or mount them standing up.
 2. Check that the holder's two pins are 20 mm apart before buying in bulk.
 3. The SS-12D00 is out of stock on etstore.in, so buy it from Robu. Robu's page title says SS-12D00, but its spec list mentions a different model (SS23D14), so check the photo or order a few first. [Sharvi Electronics](https://sharvielectronics.com/product/ss-12d00-mini-spdt-slide-switch-vertical-pcb-mountable/) also sells it. Other slide switches on etstore.in have different pin spacing and won't fit.
+4. The event kit offers green, red or blue. Blue LEDs need almost the full 3 V of the coin cell. In simulation they blink dimly at best, and stop blinking as the battery drains, so test blue before using it.
 
 ## Assembly
 
@@ -206,7 +207,7 @@ Only the two LEDs go on the front. Everything else is soldered on the **back** (
 3. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
 4. Solder Q1 and Q2 on the back. Match the flat face to the straight edge of the outline on the board; on both, the flat face points toward the middle of the board. With the flat face toward you and the legs down, a BC547's legs are C, B, E from left to right, which matches the pads.
 5. Solder SW1 (slide switch, top-centre) on the back.
-6. Solder the two LEDs on the front as the cat's eyes. In both eyes, the long leg (anode, +) goes in the right-hand hole, seen from the front. The flat side of the LED faces the short white line. Trim the leads, then solder BT1 (coin-cell holder) on the back with its + pin in the top hole. The holder goes last because it covers the middle of the board.
+6. Solder the two LEDs (same colour) on the front as the cat's eyes. In both eyes, the long leg (anode, +) goes in the right-hand hole, seen from the front. The flat side of the LED faces the short white line. Trim the leads, then solder BT1 (coin-cell holder) on the back with its + pin in the top hole. The holder goes last because it covers the middle of the board.
 7. Trim all leads flush so they don't scratch.
 8. Slide in a CR2032 (+ side up), flip SW1 on, and the cat starts blinking.
 9. Write your initials in the "NAME" box on the back and thread a keychain through the ear.
