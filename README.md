@@ -167,12 +167,31 @@ The timing above is the idealised version. In practice, BC547 gain and capacitor
 | Board size | 40.0 × 40.0 mm cat outline |
 | Layers | 2 |
 | Power | 1 × CR2032 (3 V lithium coin cell), switched by SW1 |
+| Battery life | About a week of non-stop blinking with green or red LEDs (estimate, see [Battery life](#battery-life)) |
 | LED current | Roughly 1 mA per lit LED (3 V − LED drop, through 1 kΩ). Gentle on the coin cell, but not very bright in daylight |
 | Keychain hole | 3.2 mm plated hole, 4.6 mm ring, in the left ear; it is the knot of the silkscreen bow |
 | Front silkscreen | Cat face, മേക്കർ പൂച്ച in a hand-lettered style, TinkerSpace wordmark, Lion Circuits logo |
 | Back silkscreen | "NAME" write-on box for your initials, ALT / SYNC jumper labels |
 | PCB fab | Lion Circuits |
 | EDA tool | EasyEDA Standard (schematic first, PCB derived from it) |
+
+### Battery life
+
+Estimated run time on a fresh, good-quality CR2032 at room temperature:
+
+| LEDs | Mode | Average current | Non-stop | At 8 hours a day |
+|---|---|---|---|---|
+| Green | ALT | about 0.95 mA | about 8 days | about 24 days |
+| Green | SYNC | about 0.75 mA | about 10 days | about 32 days |
+| Red | ALT | about 1.1 mA | about 7 days | about 20 days |
+| Red | SYNC | about 0.9 mA | about 9 days | about 26 days |
+
+- **How it's worked out:** run time = usable capacity ÷ average current. The current comes from our simulation at about 2.8 V, a typical voltage for the cell under this load. The capacity is about 190 mAh, read from the 1 mA point in [Panasonic's CR2032 datasheet](https://energy.panasonic.com/dam/master/pdf/en/datasheet/lithium/CR2032_Datasheet_EN.pdf); the 225 mAh on the label is for a lighter load.
+- **Near the end:** the eyes get dimmer as the voltage drops. In simulation, green stops blinking between 2.2 V and 2.0 V, while red still blinks at 2.0 V.
+- **Blue LEDs:** there's no reliable estimate, because in simulation they stop blinking at about 2.8 V, when the cell still has charge left.
+- **Switched off:** SW1 disconnects the cell, so the badge draws nothing.
+
+These are estimates, not measurements. Cheap or old cells and cold weather shorten the run time.
 
 ## Bill of materials
 
