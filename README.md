@@ -224,17 +224,26 @@ For pictures of every step, use the [assembly guide](https://tinkerhub.github.io
 Only the two LEDs go on the front. Everything else is soldered on the **back** (the side with the coin-cell holder), with leads poking through to the front.
 
 1. **Pick the blink mode:** bridge SJ1 on the back with a blob of solder, between the middle pad and either **ALT** or **SYNC**. Never both.
-2. Solder R1 to R5 on the back. Resistors aren't polarised. Check values: 100 kΩ for R1/R2, 1 kΩ for R3/R4, 22 kΩ for R5. In the event kit, the 100 kΩ resistors have a green body, the 1 kΩ blue and the 22 kΩ tan.
-3. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
-4. Solder Q1 and Q2 on the back. Match the flat face to the straight edge of the outline on the board; on both, the flat face points toward the middle of the board. With the flat face toward you and the legs down, a BC547's legs are C, B, E from left to right, which matches the pads.
-5. Solder SW1 (slide switch, top-centre) on the back.
-6. Solder the two LEDs (same colour) on the front as the cat's eyes. In both eyes, the long leg (anode, +) goes in the right-hand hole, seen from the front. The flat side of the LED faces the short white line. Trim the leads, then solder BT1 (coin-cell holder) on the back with its + pin in the top hole. The holder goes last because it covers the middle of the board.
+
+   > ⚠️ **Don't skip this bridge.** The pads are open on a new board. Without it, LED2 (the right eye, seen from the front) isn't connected and never lights.
+2. Solder the two LEDs (same colour) on the front as the cat's eyes. In both eyes, the long leg (anode, +) goes in the right-hand hole, seen from the front. The flat side of the LED faces the short white line. Do this before the transistors, which sit right beside these joints and make them hard to reach. Trim the leads.
+3. Solder R1 to R5 on the back. Resistors aren't polarised. Go by the stripes, not the body colour, which varies between batches:
+
+   | Value | Goes in | 4 stripes | 5 stripes |
+   |---|---|---|---|
+   | 100 kΩ | R1, R2 | brown, black, **yellow**, gold | brown, black, black, **orange**, brown |
+   | 1 kΩ | R3, R4 | brown, black, **red**, gold | brown, black, black, **brown**, brown |
+   | 22 kΩ | R5 | red, red, **orange**, gold | red, red, black, **red**, brown |
+
+4. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
+5. Solder Q1 and Q2 on the back. Match the flat face to the straight edge of the outline on the board; on both, the flat face points toward the middle of the board. With the flat face toward you and the legs down, a BC547's legs are C, B, E from left to right, which matches the pads. Keep the iron off the LEDs while you solder these joints on the front.
+6. Solder SW1 (slide switch, top-centre) on the back. Then solder BT1 (coin-cell holder) on the back with its + pin in the top hole. The holder goes last because it covers the middle of the board.
 7. Trim all leads flush so they don't scratch.
 8. Slide in a CR2032 (+ side up), flip SW1 on, and the cat starts blinking.
 9. Sign the "NAME" box on the back with a fine permanent marker and thread a keychain through the ear.
 10. Take a photo or a short video, share it with **#makerpoocha**, and tag us and our PCB sponsor Lion Circuits. Instagram: [@tinkerspace.kochi](https://www.instagram.com/tinkerspace.kochi/) and [@lioncircuits](https://www.instagram.com/lioncircuits/); Facebook: [TinkerHub](https://www.facebook.com/tinkerhub) and [Lion Circuits](https://www.facebook.com/lioncircuits/); X (Twitter): [@TinkerSpaceHQ](https://x.com/TinkerSpaceHQ) and [@LionCircuits](https://x.com/LionCircuits); LinkedIn: [TinkerHub](https://www.linkedin.com/company/tinkerhub/) and [Lion Circuits](https://www.linkedin.com/company/lioncircuits/).
 
-**Troubleshooting:** If both LEDs stay on, check SJ1 isn't bridged on both sides. If nothing lights, check the cell orientation and SW1. If one LED never lights, check that LED's polarity and the capacitor polarity.
+**Troubleshooting:** If both LEDs stay on, check SJ1 isn't bridged on both sides. If nothing lights, check the cell orientation and SW1. If the right eye never lights, check that SJ1 is bridged. If either LED never lights, check that LED's polarity and the capacitor polarity.
 
 > ⚠️ **Coin-cell safety:** keep CR2032 cells and finished badges away from small children. A swallowed coin cell can cause serious internal burns within hours. If you think a cell has been swallowed, get medical help immediately.
 
