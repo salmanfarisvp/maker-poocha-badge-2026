@@ -251,7 +251,7 @@ Only the two LEDs go on the front. Everything else is soldered on the **back** (
 
 ## 3D-printed body
 
-The badge doubles as a desk toy: [`hardware/case/maker-poocha-body.stl`](hardware/case/maker-poocha-body.stl) is a sitting cat body, and the badge slides into the slot on top as the head. It has front paws, back legs and a tail that grows out of the back and curls round the right side.
+The badge doubles as a desk toy: [`hardware/case/maker-poocha-body.stl`](hardware/case/maker-poocha-body.stl) is a sitting cat body, and the badge slides into the slot on top as the head. It's one smooth shape, with front paws, rounded haunches and a tail that curls round the right side.
 
 <p align="center">
   <img src="docs/images/case-hero.png" alt="Assembled badge standing in the printed cat body" width="60%">
@@ -260,12 +260,12 @@ The badge doubles as a desk toy: [`hardware/case/maker-poocha-body.stl`](hardwar
   <img src="docs/images/case-with-badge.png" alt="Front, side and back views of the badge in the cat body" width="100%">
 </p>
 
-The renders use the board's real Gerber layers (copper, mask, silkscreen and drills) and simple models of the parts, so the fit shown is the fit you'll get. The bare body is in [`docs/images/case-body.png`](docs/images/case-body.png).
+The renders use the board's real outline and silkscreen with simple models of the main parts, including 11 mm tall capacitors. The bare body is in [`docs/images/case-body.png`](docs/images/case-body.png).
 
-- **Size:** 44 × 32 × 20 mm, about 12 cm³ of plastic.
+- **Size:** 45 × 34 × 20 mm, about 16 cm³ if printed solid (less with normal infill).
 - **Printing:** print it standing on its flat base, with the slot facing up. PLA at 0.2 mm layers is fine. You shouldn't need supports.
 - **Fit:** the slot is 1.9 mm wide for the 1.6 mm board (0.15 mm clearance on each side). If it's loose, scale the model to 99 % in X and Y; if it's tight, scale to 101 %.
-- **What it holds:** the bottom edge of the board (the paws) and two shoulder grips beside the logos. The back of the body is cut away around the battery holder and the two capacitors, so nothing presses on them.
+- **What it holds:** the bottom edge of the board (the paws) and two shoulder grips beside the logos. The back of the body stays below the battery holder and the two capacitors, so nothing presses on them.
 - **What stays visible:** the body doesn't cover any front silkscreen, including the TinkerSpace and Lion Circuits logos, or the text on the back.
 - **Battery:** to change the coin cell, lift the badge out of the body.
 
@@ -274,18 +274,16 @@ The renders use the board's real Gerber layers (copper, mask, silkscreen and dri
 [`hardware/case/maker-poocha-back-cover.stl`](hardware/case/maker-poocha-back-cover.stl) is a cat-head shell that covers the whole back of the badge, so the battery and parts don't catch on things in a bag or pocket.
 
 <p align="center">
-  <img src="docs/images/keychain-cover-hero.png" alt="Badge in the back cover with a keyring through the ear" width="55%">
-</p>
-<p align="center">
-  <img src="docs/images/keychain-cover.png" alt="Front, side and back views of the badge in the back cover" width="100%">
+  <img src="docs/images/keychain-loop.png" alt="Front and back of the empty cover, with a split ring on the loop between the ears" width="70%">
 </p>
 
-- **Size:** 43 × 43 × 12.7 mm, about 4 cm³ of plastic. There's 9 mm of room behind the board for the tallest parts (the transistors).
+- **Size:** 43 × 46 × 16.7 mm including the keyring loop, about 5 cm³ of plastic. There's 12.9 mm of room behind the board, enough for standard 11 mm tall capacitors standing upright. Keep every part under 12.5 mm, measured from the board.
 - **Fitting it:** press the badge into the cover. Eight small lips (0.55 mm) hook over the front edge, at places with no silkscreen or solder joints, so the artwork stays fully visible.
-- **Keychain:** a hollow post runs from the cover's floor to the 4.6 mm ring on the left ear, with a 3.5 mm hole through it. Thread the keyring through the cover and the board together: it carries the weight and also locks the cover on.
+- **Keychain:** clip an ordinary split ring onto the loop between the ears. The loop is 3 mm thick with a 5 mm hole, and rings of 20 to 30 mm clear the ears. The ring doesn't go through the board, so the lips alone hold the badge in.
+- **Extra lock (optional):** the hollow post behind the left ear still lines up with the board's 4.6 mm ring. Thread a thin cord or zip tie through both if the badge feels loose.
 - **Switch:** a window in the back lines up with the slide switch. Push the lever with a fingernail or a toothpick.
 - **Printing:** print it floor-down, with the open side up. PLA at 0.2 mm layers; no supports needed. The opening is 0.2 mm larger than the board all round. If it's loose, print at 99.5 %.
-- **Battery:** to change the coin cell, take the keyring off and pop the badge out.
+- **Battery:** to change the coin cell, pop the badge out (remove the cord or zip tie first, if you used one).
 - **The stand:** take the badge out of the cover to put it in the cat body.
 
 ## Contributing
