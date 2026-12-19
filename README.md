@@ -235,6 +235,8 @@ Only the two LEDs go on the front. Everything else is soldered on the **back** (
    | 1 kΩ | R3, R4 | brown, black, **red**, gold | brown, black, black, **brown**, brown |
    | 22 kΩ | R5 | red, red, **orange**, gold | red, red, black, **red**, brown |
 
+   > **Check every resistor before you solder it.** Use the [resistor reader](https://tinkerhub.github.io/maker-poocha-badge-2026/#reader) in the guide, or a multimeter.
+
 4. Solder C1 and C2 on the back. **They're polarised:** the long leg (+) goes to the + pad.
 5. Solder Q1 and Q2 on the back. Match the flat face to the straight edge of the outline on the board; on both, the flat face points toward the middle of the board. With the flat face toward you and the legs down, a BC547's legs are C, B, E from left to right, which matches the pads. Keep the iron off the LEDs while you solder these joints on the front.
 6. Solder SW1 (slide switch, top-centre) on the back. Then solder BT1 (coin-cell holder) on the back with its + pin in the top hole. The holder goes last because it covers the middle of the board.
