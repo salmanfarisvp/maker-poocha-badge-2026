@@ -212,7 +212,8 @@ Only the two LEDs go on the front. Everything else is soldered on the **back** (
 6. Solder the two LEDs (same colour) on the front as the cat's eyes. In both eyes, the long leg (anode, +) goes in the right-hand hole, seen from the front. The flat side of the LED faces the short white line. Trim the leads, then solder BT1 (coin-cell holder) on the back with its + pin in the top hole. The holder goes last because it covers the middle of the board.
 7. Trim all leads flush so they don't scratch.
 8. Slide in a CR2032 (+ side up), flip SW1 on, and the cat starts blinking.
-9. Write your initials in the "NAME" box on the back and thread a keychain through the ear.
+9. Sign the "NAME" box on the back with a fine permanent marker and thread a keychain through the ear.
+10. Take a photo or a short video and share it with **#makerpoocha**. Tag [@tinkerspace.kochi](https://www.instagram.com/tinkerspace.kochi/) on Instagram, [TinkerHub](https://www.facebook.com/tinkerhub) on Facebook, [@tinker_space](https://x.com/tinker_space) on X or [TinkerHub](https://www.linkedin.com/company/tinkerhub/) on LinkedIn.
 
 **Troubleshooting:** If both LEDs stay on, check SJ1 isn't bridged on both sides. If nothing lights, check the cell orientation and SW1. If one LED never lights, check that LED's polarity and the capacitor polarity.
 
